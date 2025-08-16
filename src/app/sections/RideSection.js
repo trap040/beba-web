@@ -113,15 +113,15 @@ export default function RideSection() {
       <section className="py-8 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center mb-8 sm:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            How does this app work
+            
           </h2>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto px-4">
             Whether you're heading to the airport, exploring the city, or need a quick 
             ride across town, Beba connects you with reliable drivers
           </p>
-          <button className="mt-6 bg-[#206606] text-white px-6 sm:px-8 py-3 rounded-lg font-semibold hover:bg-green-600 transition-colors">
+         {/* <button className="mt-6 bg-[#206606] text-white px-6 sm:px-8 py-3 rounded-lg font-semibold hover:bg-green-600 transition-colors">
             Download
-          </button>
+          </button>*/}
         </div>
 
         <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-16">
