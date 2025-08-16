@@ -79,11 +79,11 @@ export default function EatsSection() {
           </p>
           <div className="flex justify-center gap-6 text-gray-200">
             <div className="flex items-center gap-2">
-              <Star className="w-6 h-6 text-yellow-500" />
+              <Star className="w-6 h-6 text-green-500" />
               <span className="font-medium">Top-Rated Restaurants</span>
             </div>
             <div className="flex items-center gap-2">
-              <Clock className="w-6 h-6 text-blue-500" />
+              <Clock className="w-6 h-6 text-green-500" />
               <span className="font-medium">30 Min Delivery</span>
             </div>
             <div className="flex items-center gap-2">
@@ -95,8 +95,19 @@ export default function EatsSection() {
       </section>
 
       {/* Top Restaurants */}
-      <section className="py-20 bg-gray-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-20 bg-white">
+        {/* Background decorative image with opacity */}
+        <div className="absolute inset-0 z-0 opacity-10">
+          <Image
+            src="/eatsBG.svg" // You'll need to place your pattern image here
+            alt="Decorative Pattern"
+            layout="fill"
+            objectFit="cover"
+            quality={100}
+            className="w-full h-full"
+          />
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">Top Restaurants in Your Area</h2>
             <p className="text-lg text-gray-600">Discover delicious food from our top-rated partners.</p>
@@ -206,7 +217,7 @@ export default function EatsSection() {
       </section>
 
       {/* Call to Action for Partners */}
-      <section className="py-20 bg-[#206606] text-white">
+      <section className="py-20 bg-gray-200 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">Join Our Community</h2>
